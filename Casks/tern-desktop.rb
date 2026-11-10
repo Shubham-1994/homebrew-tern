@@ -1,6 +1,6 @@
 cask "tern-desktop" do
-  version "0.7.7"
-  sha256 "5a1d742ccee34b756f66f9b9d99a08ce1ad41ae9fa83001b55bf0997aac98cdc"
+  version "0.7.8"
+  sha256 "56ea74bcbc761cac3f5f4f53ac2c61cd74a7fa3fae4ec489bcd96ecd0aad3e66"
 
   url "https://github.com/Shubham-1994/homebrew-tern/releases/download/v#{version}/Tern.dmg"
   name "Tern"

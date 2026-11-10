@@ -1,28 +1,28 @@
 class Tern < Formula
   desc "Lightweight terminal-first IDE for running coding agents in parallel"
   homepage "https://github.com/Shubham-1994/homebrew-tern"
-  version "0.7.7"
+  version "0.7.8"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Shubham-1994/homebrew-tern/releases/download/v0.7.7/tern-darwin-arm64"
-      sha256 "d49443bbe7a410cab4a0ce6bf5789da67506a8640d67b9eec9ac18c4756a279d"
+      url "https://github.com/Shubham-1994/homebrew-tern/releases/download/v0.7.8/tern-darwin-arm64"
+      sha256 "3602757fe5c301c43b5f2f99f67d5cbd74b4dd0d727427654a3f336204694acf"
     end
     on_intel do
-      url "https://github.com/Shubham-1994/homebrew-tern/releases/download/v0.7.7/tern-darwin-amd64"
-      sha256 "b0982925a8acb3b94e691a5863d5cf018780a56cb2fe5b1a0cd42eb372f6cf48"
+      url "https://github.com/Shubham-1994/homebrew-tern/releases/download/v0.7.8/tern-darwin-amd64"
+      sha256 "f2df31c19ddc96850c117bd8381df8887ba83f4704b4d322b51e426376083f09"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Shubham-1994/homebrew-tern/releases/download/v0.7.7/tern-linux-arm64"
-      sha256 "7fa1f96987a3f3bd20cf53e3863262f99bd7ecbec5fd8973c2cf07efa571226b"
+      url "https://github.com/Shubham-1994/homebrew-tern/releases/download/v0.7.8/tern-linux-arm64"
+      sha256 "e88fbf25da97065c8e8f10790d9ec9e536a2961265eb5c0881824f545b91ad07"
     end
     on_intel do
-      url "https://github.com/Shubham-1994/homebrew-tern/releases/download/v0.7.7/tern-linux-amd64"
-      sha256 "d22a55bb7a7bb4c03276e4861c40abbd464fc68c14bcd97a2a9af2de9436e129"
+      url "https://github.com/Shubham-1994/homebrew-tern/releases/download/v0.7.8/tern-linux-amd64"
+      sha256 "f6693023a572720d6e1f71f8353c72b55a3ff91b06b1fe0285038e05b6c1bbec"
     end
   end
 
